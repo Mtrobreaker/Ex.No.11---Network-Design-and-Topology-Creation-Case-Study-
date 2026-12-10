@@ -14,7 +14,8 @@ The network uses a hierarchical design with a central CORE switch, five access s
 
 ### Network Topology
 
-![Campus LAN Network Topology](screenshots/campus-lan-topology.png)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a2024056-7fb4-4070-8c4d-a1ba7935b2de" />
+
 
 ### Network Components
 
